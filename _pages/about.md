@@ -77,7 +77,7 @@ layout: default
 <div class="pub-item">
   <div class="pub-title">5G RAN Slicing with Load Balanced Handovers</div>
   <div class="pub-meta">
-    <span class="pub-badge">arXiv 2025</span>
+    <span class="pub-badge">NINeS 2027</span>
   </div>
   <div class="pub-authors">
     Yongzhou Chen, <strong>Taimoor Tariq</strong>, Haitham Hassanieh, Radhika Mittal
